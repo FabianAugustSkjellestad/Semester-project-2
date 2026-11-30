@@ -19,5 +19,8 @@
   "homepage": "https://github.com/FabianAugustSkjellestad/Semester-project-2#readme",
   "devDependencies": {
     "prettier": "3.10.1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9"
   }
 }
