@@ -1,0 +1,34 @@
+// ===== Bidly design variables =====
+// Fonts
+$font-head: 'Sora', sans-serif;
+$font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+// Brand colors
+$indigo: #3b4cca; // Primary brand color
+$amber: #f5a524; // Accent color
+$ink: #1a1d29; // Dark navy - buttons / primary surface
+$black-bg: #000000; // Header + footer background
+
+// Semantic
+$success: #1f9d55;
+$danger: #dc3545;
+$warning: #f5a524;
+
+// Surfaces
+$Background: #fafafa; // Light gray background
+$Surface: #ffffff; // White surface
+$Surface-dark: #171a24; // Dark surface for cards and modals
+$border-soft: #e5e7eb; // Soft border color
+
+// Card (amber accent @ 25% opacity)
+$card-bg: rgba(245, 165, 36, 0.25); // Amber accent background for cards
+$card-border: rgba(245, 165, 36, 0.45); // Amber accent border for cards
+
+// Spacing base (4px) & radius
+$radius-sm: 10px;
+$radius-md: 12px;
+$radius-lg: 16px;
+
+// Enable tabular figures for prices/credits via utility later
+$enable-rounded: true; // Set to false to disable rounded corners globally
+$enable-shadows: true; // Same as above, but for shadows
