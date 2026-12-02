@@ -1,0 +1,24 @@
+.bidly-header {
+    background: $black-bg;
+
+    .navbar-brand {
+        font-family: $font-head;
+        font-weight: 800;
+        font-size: 1.6rem;
+        color: #fff;
+    }
+
+    .nav-link {
+        color: #fff;
+        font-weight: 600;
+        &:hover
+        &:focus {
+            color: rgba(255, 255, 255, 0.75);
+        }
+    }
+
+    .balance {
+        color: #fff;
+        font-weight: 600;
+    }
+}
