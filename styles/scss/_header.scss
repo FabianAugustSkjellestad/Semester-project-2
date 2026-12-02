@@ -21,4 +21,19 @@
         color: #fff;
         font-weight: 600;
     }
+
+    .hidden {
+        display: none !important;
+    }
+
+    .text-accent {
+        color: $amber;
+    } // #F5A524
+
+    .nav-link-bidly {
+        color: $indigo;
+        &:hover {
+            color: $amber;
+        }
+    }
 }
