@@ -11876,10 +11876,21 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+html, body {
+  height: 100%;
+}
+
 body {
   font-family: "Inter", system-ui, -apple-system, sans-serif;
   color: #1a1d29;
   background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 .font-head h1, .font-head h2, .font-head h3, .font-head h4 {
@@ -11990,6 +12001,7 @@ body {
 }
 
 .bidly-footer {
+  flex-shrink: 0;
   background: #000000;
   color: #fff;
 }
