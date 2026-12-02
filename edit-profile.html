@@ -3,13 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bidly | Auction</title>
     <meta
       name="description"
-      content="Edit your profile information on Bidly, such as profile banner, avatar and bio."
+      content="Bidly is an auction application where you can browse available listings, view details, and as a logged in user create new listings and place bids on existing listings."
     />
-    <title>Bidly | Edit Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="styles/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   </head>
   <body>
+    <header id="header" class="bidly-header">
+      <nav class="navbar navbar-expand-lg py-3 w-100">
+        <div class="container-fluid px-4 px-lg-5">
+          <a class="navbar-brand" href="/index.html">Bidly</a>
+          <button
+            id="menuButton" class="navbar-toggler bg-light" type="button">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="mobileMenu" class="collapse navbar-collapse">
+              <ul class="navbar-nav mx-auto gap-lg-4">
+                <li class="nav-item">
+                  <a class="nav-link" href="/profile.html">Profile</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/index.html">Auctions</a>
+                </li>
+              </ul>
+              <div class="d-flex align-items-center gap-2 balance">
+                <span class="credits" id="creditBalance">$1000</span>
+                </div>
+                </div>
+                </div>
+      </nav>
+    </header>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
         <h2 class="h5 fw-bold mb-3">Contact Us</h2>
