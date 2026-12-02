@@ -11931,6 +11931,18 @@ body {
   color: #fff;
   font-weight: 600;
 }
+.bidly-header .hidden {
+  display: none !important;
+}
+.bidly-header .text-accent {
+  color: #f5a524;
+}
+.bidly-header .nav-link-bidly {
+  color: #3b4cca;
+}
+.bidly-header .nav-link-bidly:hover {
+  color: #f5a524;
+}
 
 .lot-card {
   background: rgba(245, 165, 36, 0.25);
