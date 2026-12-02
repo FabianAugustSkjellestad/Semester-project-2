@@ -11886,27 +11886,32 @@ body {
   font-family: "Sora", sans-serif;
   font-weight: 700;
 }
-.font-head .bg-background {
+
+.bg-background {
   background: #fafafa;
 }
-.font-head .credits,
-.font-head .tabular {
+
+.credits,
+.tabular {
   font-variant-numeric: tabular-nums;
 }
-.font-head .search-input {
+
+.search-input {
   border-radius: 10px;
   border: 1px solid #e5e7eb;
 }
-.font-head .search-icon {
+
+.search-icon {
   color: #6b6f7a;
   pointer-events: none;
 }
-.font-head .btn-ink {
+
+.btn-ink {
   background: #1a1d29;
   color: #fff;
   border-radius: 10px;
 }
-.font-head .btn-ink:hover, .font-head .btn-ink:focus {
+.btn-ink:hover, .btn-ink:focus {
   background: #12141d;
   color: #fff;
 }
@@ -11924,7 +11929,7 @@ body {
   color: #fff;
   font-weight: 600;
 }
-.bidly-header .nav-link:hover .bidly-header .nav-link:focus {
+.bidly-header .nav-link:hover, .bidly-header .nav-link:focus {
   color: rgba(255, 255, 255, 0.75);
 }
 .bidly-header .balance {

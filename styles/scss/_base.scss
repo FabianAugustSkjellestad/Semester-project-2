@@ -9,9 +9,13 @@ body {
         font-family: $font-head;
         font-weight: 700;
     }
-    .bg-background {
+}
+
+// Global utility classes
+
+.bg-background {
         background: $background;
-    }
+}
 
     // Utility for prices / credit balance
     .credits,
@@ -39,5 +43,4 @@ body {
             background: #12141d;
             color: #fff;
         }
-    }
 }
