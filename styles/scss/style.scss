@@ -3,3 +3,8 @@
 @use "../../node_modules/bootstrap/scss/bootstrap.scss";
 
 
+// 3. Bidly components
+@import "base";
+@import "header";
+@import "cards";
+@import "footer";
