@@ -1,0 +1,43 @@
+body {
+    font-family: $font-body;
+    color: $ink;
+    background: $background;
+}
+
+.font-head {
+    h1, h2, h3, h4 {
+        font-family: $font-head;
+        font-weight: 700;
+    }
+    .bg-background {
+        background: $background;
+    }
+
+    // Utility for prices / credit balance
+    .credits,
+    .tabular {
+        font-variant-numeric: tabular-nums;
+    }
+
+    // Toolbar inputs
+    .search-input {
+        border-radius: $radius-sm;
+        border: 1px solid $border-soft;
+    }
+    .search-icon {
+        color: #6b6f7a;
+        pointer-events: none;
+    }
+
+    // Dark navy button
+    .btn-ink {
+        background: $ink;
+        color: #fff;
+        border-radius: $radius-sm;
+        &:hover,
+        &:focus {
+            background: #12141d;
+            color: #fff;
+        }
+    }
+}
