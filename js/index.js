@@ -1,5 +1,5 @@
 import { renderHeader } from "./ui/renderHeader.js";
-import { getUser } from "./storage.js";
+import { getUser } from "./js/utils/storage.js";
 import { getProfile } from "./api/profiles.js";
 
 export async function setupHeader() {
