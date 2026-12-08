@@ -1,4 +1,4 @@
-import { BASE_URL, apiKey } from "..config.js";
+import { BASE_URL, apiKey } from "../config.js";
 import { getAccessToken } from "../utils/storage.js";
 
 async function apiClient(endpoint, options = {}) {
