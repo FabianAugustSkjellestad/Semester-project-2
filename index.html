@@ -55,7 +55,7 @@
             <div class="d-flex flex-wrap gap-3">
               <div class="position-relative">
                 <input 
-                id="searchInput"
+                id="searchListings"
                 type="search"
                 class="form-control search-input ps-3 pe-5"
                 placeholder="Search for auctions..."
@@ -71,7 +71,7 @@
                 </svg>
                 </div>
                 <input
-                id="tagFilter"
+                id="filterListings"
                 type="text"
                 class="form-control search-input"
                 placeholder="Filter by tag..."
@@ -84,11 +84,24 @@
                 >+Create listing</a>
                 </div>
          </div>
+         <div class="mx-5 mt-4 mb-4 d-flex align-items-center justify-content-between mx-md-11 mx-lg-5 mx-xl-33 mx-xxl-21">
+          <h1 class="text-text fw-medium fs-2">
+            Listings
+          </h1>
+          <label for="sortListings" class="visually-hidden">Sort by:</label>
+          <select id="sortListings" class="border border-border text-text cursor-pointer bg-white p-2">
+            <option value="" disabled selected>Sort by:</option>
+            <option value="created:desc">Newest listing</option>
+            <option value="created:asc">Oldest listing</option>
+            <option value="active:desc">Active listings</option>
+            <option value="ended">Ended listings</option>
+          </select>
+         </div>
 
          <!-- Lot grid render target -->
           <div class="container-fluid px-4 px-lg-5 pb-5">
             <div
-              id="main"
+              id="listingCards"
               class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 g-lg-5">
             <!-- Lot cards will be rendered here -->
             </div>
