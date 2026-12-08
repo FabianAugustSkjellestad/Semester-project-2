@@ -13,7 +13,7 @@ export function setUser(user) {
 }
 
 export function getUser() {
-    const user = localStorage.getItem('user');
+    const user = localStorage.getItem("user");
     if (user) {
         return JSON.parse(user);
     } else {
