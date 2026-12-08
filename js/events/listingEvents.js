@@ -15,6 +15,20 @@ searchInput.addEventListener("input", async (e) => {
     renderListings(response);
 });
 
+// Filter by tag functionality
+const tagInput = document.getElementById("filterListings");
+tagInput.addEventListener("input", async (e) => {
+    const tag = tagInput.value.trim();
+
+    if (!tag) {
+        await initListings();
+        return;
+    }
+
+    const response = await filterListingsByTag(tag);
+    renderListings(response);
+});
+
 // Sort by event listener
 const sortSelect = document.getElementById("sortListings");
 sortSelect.addEventListener("change", async (e) => {
