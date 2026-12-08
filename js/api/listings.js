@@ -1,4 +1,4 @@
-import { get, post, put, del } from "./api.js";
+import { get, post, put, del } from "./apiClient.js";
 
 // Get all listings
 export async function getAllListings() {
