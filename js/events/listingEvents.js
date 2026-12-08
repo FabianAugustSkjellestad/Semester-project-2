@@ -11,7 +11,7 @@ searchInput.addEventListener("input", async (e) => {
         return;
     }
 
-    const response = await filterListingsByTag(tag);
+    const response = await searchListings(query);
     renderListings(response);
 });
 
