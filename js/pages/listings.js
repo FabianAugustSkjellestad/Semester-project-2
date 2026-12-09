@@ -13,7 +13,11 @@ export function renderListings(listings) {
     container.innerHTML = ""; // Clear existing listings
 
     listings.forEach((listing) => {
+        const col = document.createElement("div");
+        col.className = "col d-flex justify-content-center"; // Center the card in the column
+
         const card = renderListingCard(listing);
+        col.appendChild(card);
         container.appendChild(card);
     });
 }
