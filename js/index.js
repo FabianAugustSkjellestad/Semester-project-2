@@ -23,14 +23,14 @@ export async function setupHeader() {
         }
     }
 
-    headerContainer.innerHTML = renderHeader(profile);
+    headerContainer.replaceChildren(renderHeader(isLoggedIn, profile, isProfilePage));
 
     const menuButton = document.getElementById("menuButton");
     const mobileMenu = document.getElementById("mobileMenu");
 
     if (menuButton && mobileMenu) {
         menuButton.addEventListener("click", () => {
-            mobileMenu.classList.toggle("d-none");
+            mobileMenu.classList.toggle("hidden");
         });
     }
 }
