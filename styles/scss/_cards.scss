@@ -114,3 +114,29 @@
         }
     }
 }
+
+// _bid-card.scss
+.bid-card {
+    background: $card-bg; 
+    border: 1px solid $border-soft;
+    border-radius: $radius-lg;
+    padding: 1rem;
+    width: 20rem;
+
+    &__title {
+        font-family: $font-head;
+        font-weight: 700;
+        border-bottom: 1px solid rgba($ink, 0.15);
+    }
+
+    &__row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__amount {
+        font-variant-numeric: tabular-nums; 
+        font-weight: 600;
+    }
+}

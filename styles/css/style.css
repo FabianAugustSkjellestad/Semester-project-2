@@ -12059,6 +12059,28 @@ main {
   color: #ffffff;
 }
 
+.bid-card {
+  background: rgba(245, 165, 36, 0.25);
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1rem;
+  width: 20rem;
+}
+.bid-card__title {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(26, 29, 41, 0.15);
+}
+.bid-card__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bid-card__amount {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
 .bidly-footer {
   flex-shrink: 0;
   background: #000000;
