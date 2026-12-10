@@ -18,7 +18,7 @@ export function renderListings(listings) {
 
         const card = renderListingCard(listing);
         col.appendChild(card);
-        container.appendChild(card);
+        container.appendChild(col);
     });
 }
 

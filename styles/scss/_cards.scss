@@ -1,6 +1,5 @@
 .listing-card {
     background: $card-bg; // Amber accent background for cards
-    border: 1px solid $card-border; // Indigo accent border for cards
     border-radius: $radius-lg; // 16px
     overflow: hidden; // Ensures content doesn't overflow the card
     height: 100%; // Ensures the card takes up the full height of its container

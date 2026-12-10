@@ -11962,7 +11962,6 @@ main {
 
 .listing-card {
   background: rgba(245, 165, 36, 0.25);
-  border: 1px solid rgba(59, 76, 202, 0.95);
   border-radius: 16px;
   overflow: hidden;
   height: 100%;
