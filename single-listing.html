@@ -19,8 +19,32 @@
   <body>
     <header id="header" class="bidly-header">
     </header>
-    <main>
-      
+    <main class="bg-background">
+      <div class="alert-message position-fixed hidden rounded border px-4 py-2 fw-medium" style="top: 2.5rem; right: 2.5rem; z-index: 1050;"></div>
+
+      <!-- Delete confirmation modal -->
+      <div id="confirmModal"
+        class="position-fixed top-0 start-0 w-100 h-100 hidden align-items-center justify-content-center"
+        style="background: rgba(0, 0, 0, 0.5); z-index: 1050;">
+        <div class="d-flex h-100 w-100 align-items-center justify-content-center">
+          <div class="bg-white rounded shadow p-5 mx-3" style="max-width: 27.5rem; width: 100%;">
+            <p class="mb-0">Are you sure you want to delete this listing?</p>
+            <div class="mt-4 d-flex justify-content-between gap-2">
+              <button id="deleteButton" class="btn btn-danger px-5 py-2">Delete</button>
+              <button id="cancelButton" class="btn btn-secondary px-5 py-2">Cancel</button>
+              </div>
+              </div>
+              </div>
+              </div>
+
+              <!-- Listing + bids layout -->
+               <div class="container my-5 d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
+                <div id="singleListingCard"></div>
+                <div class="d-flex flex-column gap-4">
+                <div id="bidOverview"></div>
+                <div id="bidHistory"></div>
+              </div>
+            </div>
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
