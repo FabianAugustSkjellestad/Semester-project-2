@@ -2,7 +2,7 @@ import { getSingleListing } from "../api/listings.js";
 import { renderSingleListing } from "../ui/renderSingleListing.js";
 import { changeMainImage, initDeleteModal, } from "../events/singleListingEvents.js";
 import { renderBidList, renderBidOverview } from "../ui/renderBidList.js";
-import { getAccessToken, getUser } from "../utils/storage";
+import { getAccessToken, getUser } from "../utils/storage.js";
 import { initBidEvents } from "../events/bidEvents.js";
 import { setupHeader } from "../index.js";
 
