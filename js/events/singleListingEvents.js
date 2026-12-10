@@ -1,8 +1,8 @@
-import { deleteListing } from "../api/listing.js";
+import { deleteListing } from "../api/listings.js";
 import { showAlert } from "../utils/alert.js";
 
 // Image carousel on single listing page
-export function ChangeMainImage() {
+export function changeMainImage() {
     document.addEventListener("click", (e) => {
         const button = e.target.closest("[data-action]");
         if (!button) return;
