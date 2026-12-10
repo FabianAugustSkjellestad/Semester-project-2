@@ -12072,4 +12072,44 @@ main {
   text-decoration: underline;
 }
 
+.auth-card {
+  background: rgba(245, 165, 36, 0.25);
+  max-width: 36rem;
+  color: #1a1d29;
+}
+.auth-card__title {
+  font-size: 1.5rem;
+  font-family: "Sora", sans-serif;
+  color: #1a1d29;
+}
+.auth-card__label {
+  color: #1a1d29;
+}
+.auth-card__input {
+  cursor: pointer;
+  border: 1px solid rgba(59, 76, 202, 0.95);
+}
+.auth-card__input:focus {
+  border-color: #f5a524;
+  box-shadow: 0 0 0 0.2rem rgba(245, 165, 36, 0.25);
+}
+.auth-card__input::placeholder {
+  color: #9aa0ab;
+}
+.auth-card__btn {
+  background: #1a1d29;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+.auth-card__btn:hover {
+  background: rgb(86.2573850501%, 54.7478379998%, 3.9386933813%);
+}
+.auth-card__link {
+  color: #1a1d29;
+  text-decoration: none;
+}
+.auth-card__link:hover {
+  color: #f5a524;
+}
+
 /*# sourceMappingURL=style.css.map */

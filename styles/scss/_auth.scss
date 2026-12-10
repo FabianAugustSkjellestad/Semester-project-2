@@ -1,0 +1,48 @@
+.auth-card {
+    background: $card-bg;
+    max-width: 36rem;
+    color: $ink;
+
+    &__title {
+        font-size: 1.5rem;
+        font-family: $font-head;
+        color: $ink;
+    }
+
+    &__label {
+        color: $ink;
+    }
+
+    &__input {
+        cursor: pointer;
+        border: 1px solid $card-border;
+
+        &:focus {
+            border-color: $amber;
+            box-shadow: 0 0 0 0.2rem rgba($amber, 0.25);
+        }
+
+        &::placeholder {
+            color: #9aa0ab; 
+        }
+    }
+
+    &__btn {
+        background: $ink;
+        color: $surface;
+        font-size: 1.1rem;
+
+        &:hover {
+            background: darken($amber, 10%);
+        }
+    }
+
+    &__link {
+        color: $ink;
+        text-decoration: none;
+
+        &:hover {
+            color: $amber;
+        }
+    }
+}
