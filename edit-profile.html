@@ -19,8 +19,69 @@
   <body>
     <header id="header" class="bidly-header">
     </header>
-    <main>
-      
+    <main class="auth bg-background d-flex min-vh-100 align-items-start justify-content-center">
+      <!-- Alert message -->
+       <div id="alert-message position-fixed top-0 end-0 mt-4 me-4 d-none rounded border px-4 py-2 fw-medium" style="z-index: 1050;"></div>
+
+       <!-- Card for editing profile -->
+        <div class="auth-card mx-4 my-5 w-100 p-4 p-md-5">
+          <h1 class="auth-card_title text-text text-center fw-semibold mb-4">
+            Edit Profile
+          </h1>
+
+          <form id="editProfileForm">
+            <!-- Banner -->
+             <div class="mt-4 d-flex flex-column gap-1">
+              <label class="auth-card_label text-text fw-medium" for="profileBanner">
+                Update Banner
+              </label>
+              <input
+                type="url"
+                id="profileBanner"
+                name="profileBanner"
+                placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
+                class="auth-card_input form-control"
+              />
+             </div>
+
+             <!-- Profile Avatar -->
+              <div class="mt-3 d-flex flex-column gap-1">
+                <label class="auth-card_label text-text fw-semibold" for="profileAvatar">
+                  Update Avatar
+                  </label>
+                <input
+                  type="url"
+                  id="profileAvatar"
+                  name="profileAvatar"
+                  placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
+                  class="auth-card_input form-control"
+                />
+                </div>
+
+                <!-- Bio -->
+                  <div class="mt-3 d-flex flex-column gap-1">
+                    <label class="auth-card_label text-text fw-semibold" for="profileBio">
+                      Update Bio
+                    </label>
+                    <textarea
+                      id="profileBio"
+                      placeholder="Write something about yourself..."
+                      class="auth-card_input form-control"
+                      style="height: 8rem;"
+                      ></textarea>
+                      </div>
+
+                      <!-- Actions -->
+                       <div class="mt-4 d-flex flex-column flex-md-row gap-2">
+                        <button type="submit" class="auth-card_button btn btn-ink w-100 w-md-auto px-3 fs-5 text-white">
+                          Save Changes
+                          </button>
+                          <button type="button" id="cancelEdit" class="auth-card_button btn btn-outline-accent w-100 w-md-auto px-2 px-md-5 py-3 fs-5 bg-white">
+                            Cancel
+                            </button>
+                            </div>
+            </form>
+        </div>     
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -32,6 +93,5 @@
           </div>
           </div>
         </footer>
-    <script type="module" src="/js/index.js"></script>
   </body>
 </html>
