@@ -19,7 +19,7 @@ export function setupProfileEvents(name) {
     function setActiveTab(activeTab) {
         const tabs = [listingsTab, bidsTab, winsTab];
         tabs.forEach((tab) => {
-            tab.classList.remove('border-bottom, border-2', 'border-accent');
+            tab.classList.remove('border-bottom', 'border-2', 'border-accent');
         });
 
         activeTab.classList.add('border-bottom', 'border-2', 'border-accent');

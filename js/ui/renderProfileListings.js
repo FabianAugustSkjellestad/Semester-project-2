@@ -3,7 +3,7 @@ export function renderProfileListings(listings, content) {
     content.className = "d-flex flex-wrap justify-content-center mx-auto mt-4 mb-4 gap-3 gap-md-4"; // Add Bootstrap classes for layout
     content.style.maxWidth = "56rem"; // Set max width for the container
 
-    if (listings.length) {
+    if (!listings.length) {
         const empty = document.createElement("p");
         empty.textContent = "No listings yet.";
         empty.className = "w-100 text-center m-3";
