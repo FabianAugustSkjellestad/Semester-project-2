@@ -1,4 +1,4 @@
-import { showAlert } from "../utils/alerts.js";
+import { showAlert } from "../utils/alert.js";
 import { bidOnListing } from "../api/bids.js";
 
 export async function handleBidClick(e) {
@@ -18,7 +18,7 @@ export async function handleBidClick(e) {
     }
 
     if (amount <= highestBid) {
-        showAlert("Your bid must be higher than ${highestBid}", "error", 3000);
+        showAlert(`Your bid must be higher than ${highestBid}`, "error", 3000);
         return;
     }
 
