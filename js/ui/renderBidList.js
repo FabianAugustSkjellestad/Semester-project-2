@@ -27,7 +27,7 @@ export function renderBidList(bids) {
             bidInfo.className = 'd-flex justify-content-between align-items-center border-bottom pb-1';
 
             const bidder = document.createElement('span');
-            bidder.textContent = `${bid.bidderName}`;
+            bidder.textContent = bid.bidder?.name ?? 'Unknown';
             bidder.className = 'fw-medium';
 
             const amount = document.createElement('span');
