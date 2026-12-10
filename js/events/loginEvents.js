@@ -42,7 +42,7 @@ export function handleLogin() {
 
         try {
             const data = await loginUser(credentials);
-            setAccessToken(data.data.setAccessToken);
+            setAccessToken(data.data.accessToken);
             setUser(data.data);
 
             showAlert("Login successful!", "success", 3000);
