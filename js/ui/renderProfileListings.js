@@ -25,7 +25,7 @@ export function renderProfileListings(listings, content) {
         const button = document.createElement("a");
         button.textContent = "View more";
         button.href = "";
-        button.className = "position-absolute top-0 end-0 mt-2 me-2 bg-accent text-white small px-2 py-2 rounded";
+        button.className = "btn btn-ink position-absolute top-0 end-0 mt-2 me-2"; // Bootstrap button classes
         button.style.zIndex = "10"; // Ensure the button is above the image
         button.href = `./single-listing.html?id=${listing.id}`; // Link to the single listing page
 
@@ -77,7 +77,7 @@ export function renderProfileBids(bids, content) {
         const button = document.createElement("a");
         button.textContent = "View more";
         button.href = "";
-        button.className = "position-absolute top-0 end-0 mt-2 me-2 bg-accent text-white small px-2 py-2 rounded";
+        button.className = "btn btn-ink position-absolute top-0 end-0 mt-2 me-2";
         button.style.zIndex = "10";
         button.href = `./single-listing.html?id=${listing.id}`;
 
@@ -129,8 +129,7 @@ export function renderProfileWins(wins, content) {
 
         const button = document.createElement("a");
         button.textContent = "View more";
-        button.href = "";
-        button.className = "position-absolute top-0 end-0 mt-2 me-2 bg-accent text-white small px-2 py-2 rounded";
+        button.className = "btn btn-ink position-absolute top-0 end-0 mt-2 me-2";
         button.style.zIndex = "10";
         button.href = `./single-listing.html?id=${listing.id}`;
 

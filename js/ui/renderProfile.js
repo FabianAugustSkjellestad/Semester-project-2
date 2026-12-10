@@ -19,7 +19,7 @@ export function renderProfile(profile) {
 
     const editButton = document.createElement("button");
     editButton.textContent = "Edit profile";
-    editButton.className = "position-absolute top-0 end-0 m-2 px-3 py-2 bg-dark text-white rounded border border-white";
+    editButton.className = "btn btn-ink position-absolute top-0 end-0 mt-2 me-2";
     editButton.id = "editButton";
 
     bannerWrapper.append(banner, editButton);
