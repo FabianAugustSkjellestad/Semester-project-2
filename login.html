@@ -19,6 +19,54 @@
   <body>
     <header id="header" class="bidly-header">
     </header>
+    <main class="bg-background d-flex align-items-start justify-content-center">
+      <!-- Alert message -->
+       <div class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-4 py-2 fw-medium"
+       role="alert">
+       </div> 
+
+       <!-- Auth card -->
+        <div class="auth-card mx-3 mt-5 mb5 w-100 p-4 p-md-5 shadow-sm rounded">
+          <form id="loginForm">
+            <h1 class="auth-card_title text-center fw-semibold mb-4">Log in</h1>
+
+            <!-- Email -->
+             <div class="d-flex flex-column gap-1 mt-3">
+              <label class="fw-medium auth-card_label" for="email">Email</label>
+              <input 
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              class="form-control auth-card_input"
+              required
+              />
+              <span id="emailError" class="small text-danger"></span>
+              </div>
+
+            <!-- Password -->
+              <div class="d-flex flex-column gap-1 mt-3">
+                <label class="fw-medium auth-card_label" for="password">Password</label>
+                <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                class="form-control auth-card_input"
+                required
+                />
+                <span id="passwordError" class="small text-danger"></span>
+                </div>
+
+            <!-- Submit button -->
+              <button type="submit" class="auth-card_btn btn w-100 mt-4 py-2">Log in</button>
+
+              <p class="text-center small mt-3 mb-0">
+                Don't have an account? <a href="register.html" class="auth-card_link fw-semibold">Register</a>
+              </p>
+          </form>
+        </div> 
+    </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
         <h2 class="h5 fw-bold mb-3">Contact Us</h2>
