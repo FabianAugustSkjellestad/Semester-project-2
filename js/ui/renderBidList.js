@@ -102,11 +102,11 @@ export function renderBidOverview(listing,
     const gavelIcon = document.createElement('span');
     gavelIcon.className = "fa-solid fa-gavel me-2";
 
-    const endDateText = document.createElement('span');
+    const endDate = document.createElement('span');
     const endsAt = new Date(listing.endsAt);
     const hasEnded = endsAt < new Date();
     const endText = document.createElement('span');
-    endText.textContent = hasEnded ? "Ended" : "Ends:";
+    endText.textContent = hasEnded ? "Ended:" : "Ends:";
     endDate.textContent = endsAt.toLocaleString();
     endDate.className = "fw-semibold";
 
