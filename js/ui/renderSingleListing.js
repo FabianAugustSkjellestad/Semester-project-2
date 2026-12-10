@@ -1,6 +1,6 @@
 export function renderSingleListing(listing) {
     const card = document.createElement('div');
-    card.className = "bg-white rounded shadow-sm p-4";
+    card.className = "listing-detail";
     card.style.maxWidth = "42rem";
 
     // Create the image element
@@ -42,7 +42,7 @@ export function renderSingleListing(listing) {
         bigImageContainer.appendChild(bigImage);
 
         if (media.length > 1) {
-            bigImageContainer.appendChild(prevButton, nextButton);
+            bigImageContainer.append(prevButton, nextButton);
         }
 
         bigImageContainer.dataset.carousel = "true"; 
@@ -65,7 +65,7 @@ item.url && item.url.trim() !== ""
                     smallImage.src = "./images/placeholder-image.jpg"; // Fallback image
                 };
 
-                smallImage.className = "object-fit-cover";
+                smallImage.className = "listing-detail__thumb";
                 smallImage.style.width = "80px";
                 smallImage.style.height = "80px";
                 smallImage.alt = item?.alt || "Listing Image"; // Fallback alt text
@@ -78,7 +78,7 @@ item.url && item.url.trim() !== ""
         // Title and Description
         const title = document.createElement('h1');
         title.textContent = listing.title;
-        title.className = "fs-4 mt-3 mt-lg-5 fw-semibold";
+        title.className = "listing-detail__title fs-4 mt-3 mt-lg-5";
         card.appendChild(title);
 
         const description = document.createElement('p');
@@ -94,7 +94,7 @@ item.url && item.url.trim() !== ""
             listing.tags.forEach((tag) => {
                 const tagEl = document.createElement('span');
                 tagEl.textContent = tag;
-                tagEl.className = "bg-background small px-2 py-0 border rounded";
+                tagEl.className = "listing-detail__tag";
                 tagsContainer.appendChild(tagEl);
             });
             card.appendChild(tagsContainer);

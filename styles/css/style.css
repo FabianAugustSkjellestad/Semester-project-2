@@ -12081,6 +12081,53 @@ main {
   font-weight: 600;
 }
 
+.listing-detail {
+  background: rgba(245, 165, 36, 0.25);
+  border-radius: 16px;
+  padding: 1.25rem;
+  max-width: 42rem;
+}
+.listing-detail__title {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+}
+.listing-detail__thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.listing-detail__tag {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  padding: 0.05rem 0.5rem;
+}
+
+.bid-card {
+  background: rgba(245, 165, 36, 0.25);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+}
+.bid-card__title {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+.bid-card__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(26, 29, 41, 0.1);
+}
+.bid-card__row:last-child {
+  border-bottom: none;
+}
+
 .bidly-footer {
   flex-shrink: 0;
   background: #000000;

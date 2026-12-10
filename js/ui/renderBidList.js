@@ -1,7 +1,7 @@
 // Bid history card
 export function renderBidList(bids) {
     const card = document.createElement('div');
-    card.className = 'bg-white rounded shadow-sm p-3';
+    card.className = 'bid-card';
     card.style.width = '20rem';
 
     const title = document.createElement('h2');
@@ -49,7 +49,7 @@ export function renderBidOverview(listing,
         const bids = listing.bids;
 
         const card = document.createElement('div');
-        card.className = 'bg-white rounded shadow-sm p-3';
+        card.className = 'bid-card';
         card.style.width = '20rem';
 
         // Title
@@ -136,8 +136,7 @@ export function renderBidOverview(listing,
 
         const placeBidButton = document.createElement('button');
         placeBidButton.textContent = 'Place Bid';
-        placeBidButton.className = 'bg-accent px-2 rounded fw-medium text-white';
-        placeBidButton.style.cursor = 'pointer';
+        placeBidButton.className = 'btn btn-ink px-4 py-2 flex-fill text-center';
         placeBidButton.dataset.placeBid = "";
         placeBidButton.dataset.listingId = listing.id;
         placeBidButton.dataset.highestBid = highestBid;
@@ -154,13 +153,11 @@ export function renderBidOverview(listing,
         const editButton = document.createElement('a');
         editButton.href = `/edit-listing.html?id=${listing.id}`;
         editButton.textContent = 'Edit listing';
-        editButton.className = 'bg-accent px-5 rounded text-white';
-        editButton.style.cursor = 'pointer';
+        editButton.className = 'btn btn-ink px-4 py-2 flex-fill text-center';
 
         const deleteButton = document.createElement('button');
         deleteButton.textContent = 'Delete listing';
-        deleteButton.className = 'border border-accent rounded text-accent px-4';
-        deleteButton.style.cursor = 'pointer';
+        deleteButton.className = 'btn btn-danger px-4 py-2 flex-fill text-center';
         deleteButton.dataset.delete = listing.id;
 
         toolContainer.append(editButton, deleteButton);
