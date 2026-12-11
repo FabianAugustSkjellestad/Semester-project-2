@@ -156,7 +156,7 @@ export function renderBidOverview(
     toolContainer.className = "d-flex justify-content-between my-5 gap-3";
 
     const editButton = document.createElement("a");
-    editButton.href = `/edit-listing.html?id=${listing.id}`;
+    editButton.href = `edit-listing.html?id=${listing.id}`;
     editButton.textContent = "Edit listing";
     editButton.className = "btn btn-ink px-4 py-2 flex-fill text-center";
 
