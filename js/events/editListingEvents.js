@@ -3,7 +3,7 @@ import { updateListing } from "../api/listings.js";
 
 export function setupEditListingEvents(id) {
     const form = document.getElementById('editListingForm');
-    const cancelButton = document.getElementById('cancelEdit');
+    const cancelButton = document.getElementById('cancelButton');
 
     if (!form) return;
 
@@ -42,7 +42,9 @@ export function setupEditListingEvents(id) {
         }
     });
 
-    cancelButton.addEventListener('click', () => {
+    if (cancelButton) {
+        cancelButton.addEventListener('click', () => {
         window.location.href = `./single-listing.html?id=${id}`;
     });
+}
 }

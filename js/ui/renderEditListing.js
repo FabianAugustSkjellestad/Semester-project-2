@@ -9,7 +9,7 @@ export async function renderEditListing(id) {
         document.getElementById("listingDescription").value = listing.description || "";
         document.getElementById("tags").value = listing.tags?.join(", ") || "";
 
-        const imageContainer = document.getElementById("imageContainer");
+        const imageContainer = document.getElementById("imageInputContainer");
         imageContainer.innerHTML = ""; // Clear existing images
 
         const media = listing.media || [];
@@ -20,18 +20,18 @@ export async function renderEditListing(id) {
 
         media.forEach((image) => {
             const content = document.createElement("div");
-            content.className = "mt-3 flex flex-col gap-1";
+            content.className = "mt-3 d-flex flex-column gap-1";
 
             const label = document.createElement("label");
             label.textContent = "Image URL";
-            label.className = "text-text font-semibold md:text-lg";
+            label.className = "form-label fw-semibold";
 
             const input = document.createElement("input");
             input.type = "url";
             input.value = image.url || "";
             input.name = "imageUrl";
             input.placeholder = "Enter image URL";
-            input.className = "border-border text-placeholder focus:outline-accent rounded-md border px-2 py-3 text-sm md:text-base";
+            input.className = "form-control auth-input";
 
             content.append(label, input);
             imageContainer.appendChild(content);
