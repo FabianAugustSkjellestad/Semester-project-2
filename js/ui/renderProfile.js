@@ -102,17 +102,17 @@ export function renderProfile(profile) {
 
     const listingsTab = document.createElement("button");
     listingsTab.textContent = "My Listings";
-    listingsTab.className = "btn btn-link fs-6 fw-medium text-decoration-none";
+    listingsTab.className = "btn btn__link fs-6 fw-medium text-decoration-none";
     listingsTab.id = "listingsTab";
 
     const bidsTab = document.createElement("button");
     bidsTab.textContent = "My Bids";
-    bidsTab.className = "btn btn-link fs-6 fw-medium text-decoration-none";
+    bidsTab.className = "btn btn__link fs-6 fw-medium text-decoration-none";
     bidsTab.id = "bidsTab";
 
     const winsTab = document.createElement("button");
     winsTab.textContent = "My Wins";
-    winsTab.className = "btn btn-link fs-6 fw-medium text-decoration-none";
+    winsTab.className = "btn btn__link fs-6 fw-medium text-decoration-none";
     winsTab.id = "winsTab";
 
     tabs.append(listingsTab, bidsTab, winsTab);
