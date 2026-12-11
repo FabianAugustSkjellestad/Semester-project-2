@@ -39,7 +39,7 @@ export function setupAddImageEvent() {
 // Create listing form submission event listener
 export async function createListingEvent() {
     const form = document.getElementById('createListingForm');
-    const cancelListing = document.getElementById('cancelListing');
+    const cancelButton = document.getElementById('cancelButton');
 
     form.addEventListener('submit', async (event) => {
         event.preventDefault();
