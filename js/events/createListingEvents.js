@@ -2,7 +2,7 @@ import { showAlert } from "../utils/alert.js";
 import { createListing } from "../api/listings.js";
 
 // Add images to create listing form
-export function setupImageEvent() {
+export function setupAddImageEvent() {
     const addImageButton = document.getElementById('addImageButton');
     const imageContainer = document.getElementById('imageInputContainer');
 

@@ -1,7 +1,7 @@
 import { authGuard } from "../utils/authGuard.js";
 import { renderEditListing } from "../ui/renderEditListing.js";
 import { setupEditListingEvents } from "../events/editListingEvents.js";
-import { setupAddImageEvents } from "../events/createListingEvents.js";
+import { setupAddImageEvent } from "../events/createListingEvents.js";
 import { setupHeader } from "../index.js";
 
 authGuard();
