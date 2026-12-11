@@ -14,12 +14,86 @@
     rel="stylesheet" />
     <link rel="stylesheet" href="styles/css/style.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <script type="module" src="./js/pages/listings.js"></script>
+    <script type="module" src="./js/pages/editListing.js"></script>
   </head>
   <body>
     <header id="header" class="bidly-header">
     </header>
-    <main>
+    <main class="bg-background d-flex align-items-center justify-content-center" >
+      <div class="alert-message d-none position-fixed top-0 end-0 mt-4 me-4 rounded px-3 py-2 fw-medium border" ></div>
+
+      <div class="auth-card mx-4 my-5 w-100">
+        <h1 class="auth-card__title text-center fw-semibold mb-4">Edit Listing</h1>
+
+        <form id="editListingForm">
+          <div class="mb-3">
+            <label class="form-label fw-semibold" for="listingTitle">Title</label>
+            <input
+              type="text"
+              id="listingTitle"
+              name="listingTitle"
+              class="form-control auth-input"
+              placeholder="Enter listing title"
+              />
+              </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold" for="listingDescription">Description</label>
+            <textarea
+              id="listingDescription"
+              name="listingDescription"
+              rows="4"
+              class="form-control auth-input"
+              placeholder="Enter listing description"
+              ></textarea>
+              </div>
+
+              <div id="imageInputContainer">
+                <div class="mb-3">
+                  <label class="form-label fw-semibold" for="listingImage">Image URL</label>
+                  <input
+                    type="url"
+                    id="listingImage"
+                    name="listingImage"
+                    class="form-control auth-input"
+                    placeholder="Enter image URL"
+                    />
+                </div>
+              </div>
+
+              <div class="d-flex justify-content-end mb-3">
+                <button
+                  type="button"
+                  id="addImageButton"
+                  class="btn btn-ink text-accent p-0 fs-4"
+                  title="Add another image"
+                  aria-label="Add another image"
+                  >
+                  <i class="fa-regular fa-image"></i>
+                  </button>
+                  </div>
+
+                  <div class="mb-4">
+                    <label class="form-label fw-semibold" for="tags">Tags</label>
+                    <input
+                      type="text"
+                      id="tags"
+                      name="tags"
+                      class="form-control auth-input"
+                      placeholder="Enter tags separated by commas"
+                      />
+                      </div>
+
+                      <div class="d-flex flex-column flex-md-row gap-2">
+                        <button type="submit" class="btn btn-ink flex-fill flex-md-grow-0">
+                          Submit Changes
+                        </button>
+                        <button type="button" id="cancelButton" class="btn btn-danger flex-fill flex-md-grow-0">
+                          Cancel
+                          </button>
+                        </div>
+        </form>
+      </div>
       
     </main>
     <footer class="bidly-footer py-4 mt-5">
@@ -32,6 +106,5 @@
           </div>
           </div>
         </footer>
-    <script type="module" src="/js/index.js"></script>
   </body>
 </html>
