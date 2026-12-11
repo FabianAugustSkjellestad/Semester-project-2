@@ -123,12 +123,13 @@
     background: $card-bg; 
     border: 1px solid $border-soft;
     border-radius: $radius-lg;
-    padding: 1rem;
-    width: 20rem;
+    padding: 1rem 1.25rem;
 
     &__title {
         font-family: $font-head;
         font-weight: 700;
+        font-size: 1.05rem;
+        margin-bottom: 0.5rem;
         border-bottom: 1px solid rgba($ink, 0.15);
     }
 
@@ -136,6 +137,13 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
+        font-size: 0.9rem;
+        padding: 0.3rem 0;
+        border-bottom: 1px solid rgba($ink, 0.1);
+
+        &:last-child {
+            border-bottom: none;
+        }
     }
 
     &__amount {
@@ -170,31 +178,5 @@
         border-radius: 999px;
         font-size: 0.75rem;
         padding: 0.05rem 0.5rem;
-    }
-}
-
-// _bid-card.scss
-.bid-card {
-    background: $card-bg;
-    border-radius: $radius-lg;
-    padding: 1rem 1.25rem;
-
-    &__title {
-        font-family: $font-head;
-        font-weight: 700;
-        font-size: 1.05rem;
-        margin-bottom: 0.5rem;
-    }
-
-    &__row {
-        display: flex;
-        justify-content: space-between;
-        font-size: 0.9rem;
-        padding: 0.3rem 0;
-        border-bottom: 1px solid rgba($ink, 0.1);
-
-        &:last-child {
-            border-bottom: none;
-        }
     }
 }

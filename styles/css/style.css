@@ -12066,18 +12066,25 @@ main {
   background: rgba(245, 165, 36, 0.25);
   border: 1px solid #e5e7eb;
   border-radius: 16px;
-  padding: 1rem;
-  width: 20rem;
+  padding: 1rem 1.25rem;
 }
 .bid-card__title {
   font-family: "Sora", sans-serif;
   font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
   border-bottom: 1px solid rgba(26, 29, 41, 0.15);
 }
 .bid-card__row {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(26, 29, 41, 0.1);
+}
+.bid-card__row:last-child {
+  border-bottom: none;
 }
 .bid-card__amount {
   font-variant-numeric: tabular-nums;
@@ -12107,28 +12114,6 @@ main {
   border-radius: 999px;
   font-size: 0.75rem;
   padding: 0.05rem 0.5rem;
-}
-
-.bid-card {
-  background: rgba(245, 165, 36, 0.25);
-  border-radius: 16px;
-  padding: 1rem 1.25rem;
-}
-.bid-card__title {
-  font-family: "Sora", sans-serif;
-  font-weight: 700;
-  font-size: 1.05rem;
-  margin-bottom: 0.5rem;
-}
-.bid-card__row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.9rem;
-  padding: 0.3rem 0;
-  border-bottom: 1px solid rgba(26, 29, 41, 0.1);
-}
-.bid-card__row:last-child {
-  border-bottom: none;
 }
 
 .bidly-footer {
