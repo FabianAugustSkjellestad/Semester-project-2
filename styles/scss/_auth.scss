@@ -1,49 +1,49 @@
 .auth-card {
-    background: $card-bg;
-    max-width: 36rem;
+  background: $card-bg;
+  max-width: 36rem;
+  color: $ink;
+
+  &__title {
+    font-size: 1.5rem;
+    font-family: $font-head;
     color: $ink;
+  }
 
-    &__title {
-        font-size: 1.5rem;
-        font-family: $font-head;
-        color: $ink;
+  &__label {
+    color: $ink;
+  }
+
+  &__input {
+    cursor: pointer;
+    border: 1px solid $card-border;
+
+    &:focus {
+      border-color: $amber;
+      box-shadow: 0 0 0 0.2rem rgba($amber, 0.25);
     }
 
-    &__label {
-        color: $ink;
+    &::placeholder {
+      color: #9aa0ab;
     }
+  }
 
-    &__input {
-        cursor: pointer;
-        border: 1px solid $card-border;
+  &__btn {
+    background: $ink;
+    color: $surface;
+    font-size: 1.1rem;
 
-        &:focus {
-            border-color: $amber;
-            box-shadow: 0 0 0 0.2rem rgba($amber, 0.25);
-        }
-
-        &::placeholder {
-            color: #9aa0ab; 
-        }
+    &:hover {
+      background: darken($ink, 10%);
+      color: $surface;
     }
+  }
 
-    &__btn {
-        background: $ink;
-        color: $surface;
-        font-size: 1.1rem;
+  &__link {
+    color: $ink;
+    text-decoration: none;
 
-        &:hover {
-            background: darken($ink, 10%);
-            color: $surface;
-        }
+    &:hover {
+      text-decoration: underline;
     }
-
-    &__link {
-        color: $ink;
-        text-decoration: none;
-
-        &:hover {
-            text-decoration: underline;
-        }
-    }
+  }
 }

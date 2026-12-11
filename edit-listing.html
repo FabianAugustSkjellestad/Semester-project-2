@@ -10,91 +10,109 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script type="module" src="./js/pages/editListing.js"></script>
   </head>
   <body>
-    <header id="header" class="bidly-header">
-    </header>
-    <main class="bg-background d-flex align-items-start justify-content-center" >
-      <div class="alert-message d-none position-fixed top-0 end-0 mt-4 z-3 me-4 rounded px-4 py-2 fw-medium border" role="alert" ></div>
+    <header id="header" class="bidly-header"></header>
+    <main class="bg-background d-flex align-items-start justify-content-center">
+      <div
+        class="alert-message d-none position-fixed top-0 end-0 mt-4 z-3 me-4 rounded px-4 py-2 fw-medium border"
+        role="alert"
+      ></div>
 
       <div class="auth-card mx-3 mt-5 mb-5 w-100 p-4 p-md-5 shadow-sm rounded">
-        <h1 class="auth-card__title text-center fw-semibold mb-4">Edit Listing</h1>
+        <h1 class="auth-card__title text-center fw-semibold mb-4">
+          Edit Listing
+        </h1>
 
         <form id="editListingForm">
           <div class="d-flex flex-column gap-1 mt-3">
-            <label class="fw-medium auth-card__label" for="listingTitle">Title</label>
+            <label class="fw-medium auth-card__label" for="listingTitle"
+              >Title</label
+            >
             <input
               type="text"
               id="listingTitle"
               name="listingTitle"
               class="form-control auth-card__input"
               placeholder="Enter listing title"
-              />
-              </div>
+            />
+          </div>
 
           <div class="d-flex flex-column gap-1 mt-3">
-            <label class="fw-medium auth-card__label" for="listingDescription">Description</label>
+            <label class="fw-medium auth-card__label" for="listingDescription"
+              >Description</label
+            >
             <textarea
               id="listingDescription"
               name="listingDescription"
               rows="4"
               class="form-control auth-card__input"
               placeholder="Enter listing description"
-              ></textarea>
-              </div>
+            ></textarea>
+          </div>
 
-              <div id="imageInputContainer">
-                <div class="d-flex flex-column gap-1 mt-3">
-                  <label class="fw-medium auth-card__label" for="listingImage">Image URL</label>
-                  <input
-                    type="url"
-                    id="listingImage"
-                    name="listingImage"
-                    class="form-control auth-card__input"
-                    placeholder="Enter image URL"
-                    />
-                </div>
-              </div>
+          <div id="imageInputContainer">
+            <div class="d-flex flex-column gap-1 mt-3">
+              <label class="fw-medium auth-card__label" for="listingImage"
+                >Image URL</label
+              >
+              <input
+                type="url"
+                id="listingImage"
+                name="listingImage"
+                class="form-control auth-card__input"
+                placeholder="Enter image URL"
+              />
+            </div>
+          </div>
 
-              <div class="d-flex justify-content-end mt-2">
-                <button
-                  type="button"
-                  id="addImageButton"
-                  class="btn btn-ink text-accent p-0 fs-4"
-                  title="Add another image"
-                  aria-label="Add another image"
-                  >
-                  <i class="fa-regular fa-image"></i>
-                  </button>
-                  </div>
+          <div class="d-flex justify-content-end mt-2">
+            <button
+              type="button"
+              id="addImageButton"
+              class="btn btn-ink text-accent p-0 fs-4"
+              title="Add another image"
+              aria-label="Add another image"
+            >
+              <i class="fa-regular fa-image"></i>
+            </button>
+          </div>
 
-                  <div class="d-flex flex-column gap-1 mt-3">
-                    <label class="fw-medium auth-card__label" for="tags">Tags</label>
-                    <input
-                      type="text"
-                      id="tags"
-                      name="tags"
-                      class="form-control auth-card__input"
-                      placeholder="Enter tags separated by commas"
-                      />
-                      </div>
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="fw-medium auth-card__label" for="tags">Tags</label>
+            <input
+              type="text"
+              id="tags"
+              name="tags"
+              class="form-control auth-card__input"
+              placeholder="Enter tags separated by commas"
+            />
+          </div>
 
-                      <div class="d-flex flex-column flex-md-row gap-2 mt-4">
-                        <button type="submit" class="auth-card__btn btn-ink flex-fill py-2">
-                          Submit Changes
-                        </button>
-                        <button type="button" id="cancelButton" class="btn btn-cancel flex-fill py-2">
-                          Cancel
-                          </button>
-                        </div>
+          <div class="d-flex flex-column flex-md-row gap-2 mt-4">
+            <button type="submit" class="auth-card__btn btn-ink flex-fill py-2">
+              Submit Changes
+            </button>
+            <button
+              type="button"
+              id="cancelButton"
+              class="btn btn-cancel flex-fill py-2"
+            >
+              Cancel
+            </button>
+          </div>
         </form>
       </div>
-      
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -102,9 +120,11 @@
         <div class="row gy-2 fw-medium">
           <div class="col-12 col-md-4">Bygdøy Allè 28B, 0265 Oslo</div>
           <div class="col-12 col-md-4">+47 47465659</div>
-          <div class="col-12 col-md-4"><a href="mailto:contact@bidly.com">contact@bidly.com</a></div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:contact@bidly.com">contact@bidly.com</a>
           </div>
-          </div>
-        </footer>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

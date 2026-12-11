@@ -11876,7 +11876,8 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
-html, body {
+html,
+body {
   height: 100%;
 }
 
@@ -11893,7 +11894,10 @@ main {
   flex: 1 0 auto;
 }
 
-.font-head h1, .font-head h2, .font-head h3, .font-head h4 {
+.font-head h1,
+.font-head h2,
+.font-head h3,
+.font-head h4 {
   font-family: "Sora", sans-serif;
   font-weight: 700;
 }

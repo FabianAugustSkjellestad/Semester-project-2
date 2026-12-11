@@ -11,9 +11,9 @@ const params = new URLSearchParams(window.location.search);
 const id = params.get("id");
 
 if (!id) {
-    console.error("No listing ID provided in the URL.");
+  console.error("No listing ID provided in the URL.");
 } else {
-    await renderEditListing(id);
-    setupAddImageEvent();
-    setupEditListingEvents(id);
+  await renderEditListing(id);
+  setupAddImageEvent();
+  setupEditListingEvents(id);
 }

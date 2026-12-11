@@ -10,62 +10,74 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script type="module" src="./js/pages/login.js"></script>
   </head>
   <body>
-    <header id="header" class="bidly-header">
-    </header>
+    <header id="header" class="bidly-header"></header>
     <main class="bg-background d-flex align-items-start justify-content-center">
       <!-- Alert message -->
-       <div class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-4 py-2 fw-medium"
-       role="alert">
-       </div> 
+      <div
+        class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-4 py-2 fw-medium"
+        role="alert"
+      ></div>
 
-       <!-- Auth card -->
-        <div class="auth-card mx-3 mt-5 mb5 w-100 p-4 p-md-5 shadow-sm rounded">
-          <form id="loginForm">
-            <h1 class="auth-card__title text-center fw-semibold mb-4">Log in</h1>
+      <!-- Auth card -->
+      <div class="auth-card mx-3 mt-5 mb5 w-100 p-4 p-md-5 shadow-sm rounded">
+        <form id="loginForm">
+          <h1 class="auth-card__title text-center fw-semibold mb-4">Log in</h1>
 
-            <!-- Email -->
-             <div class="d-flex flex-column gap-1 mt-3">
-              <label class="fw-medium auth-card__label" for="email">Email</label>
-              <input 
+          <!-- Email -->
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="fw-medium auth-card__label" for="email">Email</label>
+            <input
               type="email"
               id="email"
               name="email"
               placeholder="Enter your email"
               class="form-control auth-card__input"
               required
-              />
-              <span id="emailError" class="small text-danger"></span>
-              </div>
+            />
+            <span id="emailError" class="small text-danger"></span>
+          </div>
 
-            <!-- Password -->
-              <div class="d-flex flex-column gap-1 mt-3">
-                <label class="fw-medium auth-card__label" for="password">Password</label>
-                <input
-                type="password"
-                id="password"
-                name="password"
-                placeholder="Enter your password"
-                class="form-control auth-card__input"
-                required
-                />
-                <span id="passwordError" class="small text-danger"></span>
-                </div>
+          <!-- Password -->
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="fw-medium auth-card__label" for="password"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              class="form-control auth-card__input"
+              required
+            />
+            <span id="passwordError" class="small text-danger"></span>
+          </div>
 
-            <!-- Submit button -->
-              <button type="submit" class="auth-card__btn btn-ink w-100 mt-4 py-2">Log in</button>
+          <!-- Submit button -->
+          <button type="submit" class="auth-card__btn btn-ink w-100 mt-4 py-2">
+            Log in
+          </button>
 
-              <p class="text-center small mt-3 mb-0">
-                Don't have an account? <a href="register.html" class="auth-card__link fw-semibold">Register</a>
-              </p>
-          </form>
-        </div> 
+          <p class="text-center small mt-3 mb-0">
+            Don't have an account?
+            <a href="register.html" class="auth-card__link fw-semibold"
+              >Register</a
+            >
+          </p>
+        </form>
+      </div>
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -73,9 +85,11 @@
         <div class="row gy-2 fw-medium">
           <div class="col-12 col-md-4">Bygdøy Allè 28B, 0265 Oslo</div>
           <div class="col-12 col-md-4">+47 47465659</div>
-          <div class="col-12 col-md-4"><a href="mailto:contact@bidly.com">contact@bidly.com</a></div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:contact@bidly.com">contact@bidly.com</a>
           </div>
-          </div>
-        </footer>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

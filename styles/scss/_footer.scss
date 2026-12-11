@@ -1,13 +1,13 @@
 .bidly-footer {
-    flex-shrink: 0; // Prevent the footer from shrinking
-    background: $black-bg;
-    color: #fff;
+  flex-shrink: 0; // Prevent the footer from shrinking
+  background: $black-bg;
+  color: #fff;
 
-    a {
-        color: #fff;
-        text-decoration: none;
-        &:hover {
-            text-decoration: underline;
-        }
+  a {
+    color: #fff;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
     }
+  }
 }

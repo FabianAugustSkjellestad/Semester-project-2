@@ -3,84 +3,88 @@ import { createListing } from "../api/listings.js";
 
 // Add images to create listing form
 export function setupAddImageEvent() {
-    const addImageButton = document.getElementById('addImageButton');
-    const imageContainer = document.getElementById('imageInputContainer');
+  const addImageButton = document.getElementById("addImageButton");
+  const imageContainer = document.getElementById("imageInputContainer");
 
-    if (!addImageButton || !imageContainer) return;
+  if (!addImageButton || !imageContainer) return;
 
-    const maxImages = 8;
+  const maxImages = 8;
 
-    addImageButton.addEventListener('click', () => {
-        const currentInputs = imageContainer.querySelectorAll('input').length;
+  addImageButton.addEventListener("click", () => {
+    const currentInputs = imageContainer.querySelectorAll("input").length;
 
-        if (currentInputs >= maxImages) {
-            showAlert('You can only add up to 8 images.', 'error', 3000);
-            return;
-        }
+    if (currentInputs >= maxImages) {
+      showAlert("You can only add up to 8 images.", "error", 3000);
+      return;
+    }
 
-        const imageContent = document.createElement('div');
-        imageContent.className = 'mt-3 flex flex-col gap-1';
+    const imageContent = document.createElement("div");
+    imageContent.className = "mt-3 flex flex-col gap-1";
 
-        const imageLabel = document.createElement('label');
-        imageLabel.textContent = 'Image URL';
-        imageLabel.className = 'text-text font-semibold md:text-lg';
+    const imageLabel = document.createElement("label");
+    imageLabel.textContent = "Image URL";
+    imageLabel.className = "text-text font-semibold md:text-lg";
 
-        const imageInput = document.createElement('input');
-        imageInput.type = 'url';
-        imageInput.name = 'imageUrl';
-        imageInput.placeholder = 'Enter image URL';
-        imageInput.className = 'border-border text-placeholder focus:outline-accent rounded-md border px-2 py-3 text-sm md:text-base';
+    const imageInput = document.createElement("input");
+    imageInput.type = "url";
+    imageInput.name = "imageUrl";
+    imageInput.placeholder = "Enter image URL";
+    imageInput.className =
+      "border-border text-placeholder focus:outline-accent rounded-md border px-2 py-3 text-sm md:text-base";
 
-        imageContent.append(imageLabel, imageInput);
-        imageContainer.appendChild(imageContent);
-    });
+    imageContent.append(imageLabel, imageInput);
+    imageContainer.appendChild(imageContent);
+  });
 }
 
 // Create listing form submission event listener
 export async function createListingEvent() {
-    const form = document.getElementById('createListingForm');
-    const cancelButton = document.getElementById('cancelButton');
+  const form = document.getElementById("createListingForm");
+  const cancelButton = document.getElementById("cancelButton");
 
-    form.addEventListener('submit', async (event) => {
-        event.preventDefault();
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
 
-        try {
-            const title = document.getElementById('listingTitle').value.trim();
-            const description = document.getElementById('listingDescription').value.trim();
-            const imageInputs = document.querySelectorAll('#imageInputContainer input',  
-            );
-            const media = Array.from(imageInputs)
-                .map((input) => input.value.trim())
-                .filter((url) => url !== '')
-                .map((url) => ({ url }));
-            const tags = document.getElementById('tags').value.trim();
-            const rawDate = document.getElementById('endDate').value;
-            const endsAt = rawDate ? new Date(rawDate).toISOString() : null;
+    try {
+      const title = document.getElementById("listingTitle").value.trim();
+      const description = document
+        .getElementById("listingDescription")
+        .value.trim();
+      const imageInputs = document.querySelectorAll(
+        "#imageInputContainer input",
+      );
+      const media = Array.from(imageInputs)
+        .map((input) => input.value.trim())
+        .filter((url) => url !== "")
+        .map((url) => ({ url }));
+      const tags = document.getElementById("tags").value.trim();
+      const rawDate = document.getElementById("endDate").value;
+      const endsAt = rawDate ? new Date(rawDate).toISOString() : null;
 
-            const listingData = {
-                title,
-                description,
-                media,
-                tags: tags ? tags.split(',').map((tag) => tag.trim()) : [],
-                endsAt,
-            };
+      const listingData = {
+        title,
+        description,
+        media,
+        tags: tags ? tags.split(",").map((tag) => tag.trim()) : [],
+        endsAt,
+      };
 
-            await createListing(listingData);
-            showAlert('Listing created successfully!', 'success', 3000);
-            setTimeout(() => {
-                window.location.href = "./index.html";
-            } , 1500);
-        } catch (error) {
-            console.error('Error creating listing:', error);
-            showAlert(
-                error.message || 'An error occurred while creating the listing.',
-                'error',
-                3000,
-            );
-        }
-    });
-
-    cancelButton.addEventListener('click', () => {
+      await createListing(listingData);
+      showAlert("Listing created successfully!", "success", 3000);
+      setTimeout(() => {
         window.location.href = "./index.html";
-    });
+      }, 1500);
+    } catch (error) {
+      console.error("Error creating listing:", error);
+      showAlert(
+        error.message || "An error occurred while creating the listing.",
+        "error",
+        3000,
+      );
+    }
+  });
+
+  cancelButton.addEventListener("click", () => {
+    window.location.href = "./index.html";
+  });
 }

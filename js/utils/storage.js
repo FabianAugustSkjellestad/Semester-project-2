@@ -1,22 +1,22 @@
 /* Functions to set and get access token and user data from local storage */
 
 export function setAccessToken(token) {
-    localStorage.setItem('accessToken', token);
+  localStorage.setItem("accessToken", token);
 }
 
 export function getAccessToken() {
-    return localStorage.getItem('accessToken');
+  return localStorage.getItem("accessToken");
 }
 
 export function setUser(user) {
-    localStorage.setItem('user', JSON.stringify(user));
+  localStorage.setItem("user", JSON.stringify(user));
 }
 
 export function getUser() {
-    const user = localStorage.getItem("user");
-    if (user) {
-        return JSON.parse(user);
-    } else {
-        return null;
-    }
+  const user = localStorage.getItem("user");
+  if (user) {
+    return JSON.parse(user);
+  } else {
+    return null;
+  }
 }

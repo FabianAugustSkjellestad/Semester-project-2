@@ -10,80 +10,97 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script type="module" src="./js/pages/listings.js"></script>
   </head>
   <body>
-    <header id="header" class="bidly-header">
-    </header>
+    <header id="header" class="bidly-header"></header>
     <main class="bg-background">
       <!-- Hero -->
-       <section class="text-center py-5 mt-4">
+      <section class="text-center py-5 mt-4">
         <h1 class="display-5 fw-bold font-head">Find your next find!</h1>
-        <p class="fs-5 fw-semibold mt-3 mb-0">Search and discover multiple products and different auctions here at Bidly!
+        <p class="fs-5 fw-semibold mt-3 mb-0">
+          Search and discover multiple products and different auctions here at
+          Bidly!
         </p>
-        </section>
-        
-        <!-- Toolbar -->
-         <div class="container-fluid px-4 px-lg mb-5">
-          <div class="d-flex flex-wrap gap-3 align-items-center justify-content-between">
-            <div class="d-flex flex-wrap gap-3">
-              <div class="position-relative">
-                <input 
+      </section>
+
+      <!-- Toolbar -->
+      <div class="container-fluid px-4 px-lg mb-5">
+        <div
+          class="d-flex flex-wrap gap-3 align-items-center justify-content-between"
+        >
+          <div class="d-flex flex-wrap gap-3">
+            <div class="position-relative">
+              <input
                 id="searchListings"
                 type="search"
                 class="form-control search-input ps-3 pe-5"
                 placeholder="Search for auctions..."
                 style="min-width: 260px"
-                />
-                <svg
-                  class="search-icon position-absolute top-50 end-0 translate-middle-y me-3"
-                  width="18" height="18" fill="none" stroke="currentColor"
-                  stroke-width="2" viewBox="0 0 24 24"
-                  >
-                    <circle cx="11" cy="11" r="7" />
-                    <path d="m21 21-4.3-4.3" />
-                </svg>
-                </div>
-                <input
-                id="filterListings"
-                type="text"
-                class="form-control search-input"
-                placeholder="Filter by tag..."
-                style="min-width: 220px"
-                />
-                </div>
-                <a 
-                href="/create-listing.html"
-                class="btn btn-ink px-4 py-2 fw-semibold"
-                >+Create listing</a>
-                </div>
-         </div>
-         <div class="mx-5 mt-4 mb-4 d-flex align-items-center justify-content-between mx-md-11 mx-lg-5 mx-xl-33 mx-xxl-21">
-          <h1 class="text-text fw-medium fs-2">
-            Listings
-          </h1>
-          <label for="sortListings" class="visually-hidden">Sort by:</label>
-          <select id="sortListings" class="border border-border text-text cursor-pointer bg-white p-2">
-            <option value="" disabled selected>Sort by:</option>
-            <option value="created:desc">Newest listing</option>
-            <option value="created:asc">Oldest listing</option>
-            <option value="active:desc">Active listings</option>
-            <option value="ended">Ended listings</option>
-          </select>
-         </div>
-
-         <!-- Lot grid render target -->
-          <div class="container-fluid px-4 px-lg-5 py-4 py-lg-5">
-            <div
-              id="listingCards"
-              class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 g-lg-5">
-            <!-- Lot cards will be rendered here -->
+              />
+              <svg
+                class="search-icon position-absolute top-50 end-0 translate-middle-y me-3"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
             </div>
+            <input
+              id="filterListings"
+              type="text"
+              class="form-control search-input"
+              placeholder="Filter by tag..."
+              style="min-width: 220px"
+            />
           </div>
+          <a
+            href="/create-listing.html"
+            class="btn btn-ink px-4 py-2 fw-semibold"
+            >+Create listing</a
+          >
+        </div>
+      </div>
+      <div
+        class="mx-5 mt-4 mb-4 d-flex align-items-center justify-content-between mx-md-11 mx-lg-5 mx-xl-33 mx-xxl-21"
+      >
+        <h1 class="text-text fw-medium fs-2">Listings</h1>
+        <label for="sortListings" class="visually-hidden">Sort by:</label>
+        <select
+          id="sortListings"
+          class="border border-border text-text cursor-pointer bg-white p-2"
+        >
+          <option value="" disabled selected>Sort by:</option>
+          <option value="created:desc">Newest listing</option>
+          <option value="created:asc">Oldest listing</option>
+          <option value="active:desc">Active listings</option>
+          <option value="ended">Ended listings</option>
+        </select>
+      </div>
+
+      <!-- Lot grid render target -->
+      <div class="container-fluid px-4 px-lg-5 py-4 py-lg-5">
+        <div
+          id="listingCards"
+          class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 g-lg-5"
+        >
+          <!-- Lot cards will be rendered here -->
+        </div>
+      </div>
     </main>
 
     <footer class="bidly-footer py-4 mt-5">
@@ -92,9 +109,11 @@
         <div class="row gy-2 fw-medium">
           <div class="col-12 col-md-4">Bygdøy Allè 28B, 0265 Oslo</div>
           <div class="col-12 col-md-4">+47 47465659</div>
-          <div class="col-12 col-md-4"><a href="mailto:contact@bidly.com">contact@bidly.com</a></div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:contact@bidly.com">contact@bidly.com</a>
           </div>
-          </div>
-        </footer>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

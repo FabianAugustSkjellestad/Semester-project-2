@@ -10,78 +10,103 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script type="module" src="./js/pages/editProfile.js"></script>
   </head>
   <body>
-    <header id="header" class="bidly-header">
-    </header>
-    <main class="auth bg-background d-flex min-vh-100 align-items-start justify-content-center">
+    <header id="header" class="bidly-header"></header>
+    <main
+      class="auth bg-background d-flex min-vh-100 align-items-start justify-content-center"
+    >
       <!-- Alert message -->
-       <div id="alert-message position-fixed top-0 end-0 mt-4 me-4 d-none rounded border px-4 py-2 fw-medium" style="z-index: 1050;"></div>
+      <div
+        id="alert-message position-fixed top-0 end-0 mt-4 me-4 d-none rounded border px-4 py-2 fw-medium"
+        style="z-index: 1050"
+      ></div>
 
-       <!-- Card for editing profile -->
-        <div class="auth-card mx-4 my-5 w-100 p-4 p-md-5">
-          <h1 class="auth-card_title text-text text-center fw-semibold mb-4">
-            Edit Profile
-          </h1>
+      <!-- Card for editing profile -->
+      <div class="auth-card mx-4 my-5 w-100 p-4 p-md-5">
+        <h1 class="auth-card_title text-text text-center fw-semibold mb-4">
+          Edit Profile
+        </h1>
 
-          <form id="editProfileForm">
-            <!-- Banner -->
-             <div class="mt-4 d-flex flex-column gap-1">
-              <label class="auth-card_label text-text fw-medium" for="profileBanner">
-                Update Banner
-              </label>
-              <input
-                type="url"
-                id="profileBanner"
-                name="profileBanner"
-                placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
-                class="auth-card_input form-control"
-              />
-             </div>
+        <form id="editProfileForm">
+          <!-- Banner -->
+          <div class="mt-4 d-flex flex-column gap-1">
+            <label
+              class="auth-card_label text-text fw-medium"
+              for="profileBanner"
+            >
+              Update Banner
+            </label>
+            <input
+              type="url"
+              id="profileBanner"
+              name="profileBanner"
+              placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
+              class="auth-card_input form-control"
+            />
+          </div>
 
-             <!-- Profile Avatar -->
-              <div class="mt-3 d-flex flex-column gap-1">
-                <label class="auth-card_label text-text fw-semibold" for="profileAvatar">
-                  Update Avatar
-                  </label>
-                <input
-                  type="url"
-                  id="profileAvatar"
-                  name="profileAvatar"
-                  placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
-                  class="auth-card_input form-control"
-                />
-                </div>
+          <!-- Profile Avatar -->
+          <div class="mt-3 d-flex flex-column gap-1">
+            <label
+              class="auth-card_label text-text fw-semibold"
+              for="profileAvatar"
+            >
+              Update Avatar
+            </label>
+            <input
+              type="url"
+              id="profileAvatar"
+              name="profileAvatar"
+              placeholder="https://unsplash.com/photos/a-glass-vase-with-a-blue-and-green-design-GtAwhwOWAXo"
+              class="auth-card_input form-control"
+            />
+          </div>
 
-                <!-- Bio -->
-                  <div class="mt-3 d-flex flex-column gap-1">
-                    <label class="auth-card_label text-text fw-semibold" for="profileBio">
-                      Update Bio
-                    </label>
-                    <textarea
-                      id="profileBio"
-                      placeholder="Write something about yourself..."
-                      class="auth-card_input form-control"
-                      style="height: 8rem;"
-                      ></textarea>
-                      </div>
+          <!-- Bio -->
+          <div class="mt-3 d-flex flex-column gap-1">
+            <label
+              class="auth-card_label text-text fw-semibold"
+              for="profileBio"
+            >
+              Update Bio
+            </label>
+            <textarea
+              id="profileBio"
+              placeholder="Write something about yourself..."
+              class="auth-card_input form-control"
+              style="height: 8rem"
+            ></textarea>
+          </div>
 
-                      <!-- Actions -->
-                       <div class="mt-4 d-flex flex-column flex-md-row gap-2">
-                        <button type="submit" class="btn btn-ink w-100 w-md-auto px-3 py-3 fs-5">
-                          Save Changes
-                          </button>
-                          <button type="button" id="cancelEdit" class="btn btn-cancel w-100 w-md-auto px-3 py-3 fs-5">
-                            Cancel
-                            </button>
-                            </div>
-            </form>
-        </div>     
+          <!-- Actions -->
+          <div class="mt-4 d-flex flex-column flex-md-row gap-2">
+            <button
+              type="submit"
+              class="btn btn-ink w-100 w-md-auto px-3 py-3 fs-5"
+            >
+              Save Changes
+            </button>
+            <button
+              type="button"
+              id="cancelEdit"
+              class="btn btn-cancel w-100 w-md-auto px-3 py-3 fs-5"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -89,9 +114,11 @@
         <div class="row gy-2 fw-medium">
           <div class="col-12 col-md-4">Bygdøy Allè 28B, 0265 Oslo</div>
           <div class="col-12 col-md-4">+47 47465659</div>
-          <div class="col-12 col-md-4"><a href="mailto:contact@bidly.com">contact@bidly.com</a></div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:contact@bidly.com">contact@bidly.com</a>
           </div>
-          </div>
-        </footer>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

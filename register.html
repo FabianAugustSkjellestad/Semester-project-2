@@ -10,63 +10,72 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script type="module" src="./js/pages/register.js"></script>
   </head>
   <body>
-    <header id="header" class="bidly-header">
-    </header>
+    <header id="header" class="bidly-header"></header>
     <main class="bg-background d-flex align-items-start justify-content-center">
-      <div class="alert-message position-fixed top-0 end-0 mt-4 d-none rounded border px-4 py-2 fw-medium"
-      style="z-index: 1050;">
-    </div>
+      <div
+        class="alert-message position-fixed top-0 end-0 mt-4 d-none rounded border px-4 py-2 fw-medium"
+        style="z-index: 1050"
+      ></div>
 
-    <div class="auth-card rounded shadow-sm p-4 p-md-5 mx-3 mx-md-0 mt-5 mb-5 w-100">
-      <form id="registerForm">
-        <h1 class="auth-card__title text-center fw-semibold mb-4">
-          Register account
-        </h1>
+      <div
+        class="auth-card rounded shadow-sm p-4 p-md-5 mx-3 mx-md-0 mt-5 mb-5 w-100"
+      >
+        <form id="registerForm">
+          <h1 class="auth-card__title text-center fw-semibold mb-4">
+            Register account
+          </h1>
 
-        <div class="d-flex flex-column gap-1 mt-3">
-          <label class="auth-card__label fw-medium" for="name">Name</label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            placeholder="Enter your name"
-            class="auth-card__input form-control"
-            required
-          />
-          <span id="nameError" class="small text-danger"></span>
-        </div>
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="auth-card__label fw-medium" for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              class="auth-card__input form-control"
+              required
+            />
+            <span id="nameError" class="small text-danger"></span>
+          </div>
 
-        <div class="d-flex flex-column gap-1 mt-3">
-          <label class="auth-card__label fw-medium" for="email">Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="Enter your email"
-            class="auth-card__input form-control"
-            required
-          />
-          <span id="emailError" class="small text-danger"></span>
-        </div>
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="auth-card__label fw-medium" for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              class="auth-card__input form-control"
+              required
+            />
+            <span id="emailError" class="small text-danger"></span>
+          </div>
 
-        <div class="d-flex flex-column gap-1 mt-3">
-          <label class="auth-card__label fw-medium" for="password">Password</label>
-          <input
-            type="password"
-            id="password"
-            name="password"
-            placeholder="Enter your password"
-            class="auth-card__input form-control"
-            required
-          />
-          <span id="passwordError" class="small text-danger"></span>
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label class="auth-card__label fw-medium" for="password"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              class="auth-card__input form-control"
+              required
+            />
+            <span id="passwordError" class="small text-danger"></span>
           </div>
 
           <div class="d-flex align-items-center gap-2 mt-3 ps-1">
@@ -79,18 +88,19 @@
             />
             <label class="auth-card__label small m-0" for="terms">
               I agree to the Terms &amp; Conditions and Privacy Policy
-              </label>
-              </div>
+            </label>
+          </div>
 
-        <button type="submit" class="auth-card__btn btn-ink w-100 mt-4 py-2">
-          Register
+          <button type="submit" class="auth-card__btn btn-ink w-100 mt-4 py-2">
+            Register
           </button>
 
-        <p class="text-center small mt-3 mb-0">
-          Already have an account? <a href="login.html" class="auth-card__link fw-semibold">Log in</a>
+          <p class="text-center small mt-3 mb-0">
+            Already have an account?
+            <a href="login.html" class="auth-card__link fw-semibold">Log in</a>
           </p>
-      </form>
-    </div>
+        </form>
+      </div>
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -98,10 +108,12 @@
         <div class="row gy-2 fw-medium">
           <div class="col-12 col-md-4">Bygdøy Allè 28B, 0265 Oslo</div>
           <div class="col-12 col-md-4">+47 47465659</div>
-          <div class="col-12 col-md-4"><a href="mailto:contact@bidly.com">contact@bidly.com</a></div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:contact@bidly.com">contact@bidly.com</a>
           </div>
-          </div>
-        </footer>
+        </div>
+      </div>
+    </footer>
     <script type="module" src="/js/index.js"></script>
   </body>
 </html>

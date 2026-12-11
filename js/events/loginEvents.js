@@ -4,59 +4,59 @@ import { isValidEmail, isValidPassword } from "../utils/validation.js";
 import { setAccessToken, setUser } from "../utils/storage.js";
 
 export function handleLogin() {
-    const form = document.getElementById("loginForm");
-    
-    const emailInput = document.getElementById("email");
-    const passwordInput = document.getElementById("password");
+  const form = document.getElementById("loginForm");
 
-    const emailError = document.getElementById("emailError");
-    const passwordError = document.getElementById("passwordError");
+  const emailInput = document.getElementById("email");
+  const passwordInput = document.getElementById("password");
 
-    emailInput.addEventListener("blur", () => {
-        const result = isValidEmail(emailInput.value);
-        emailError.textContent = result.message;
-    });
+  const emailError = document.getElementById("emailError");
+  const passwordError = document.getElementById("passwordError");
 
-    passwordInput.addEventListener("blur", () => {
-        const result = isValidPassword(passwordInput.value);
-        passwordError.textContent = result.message;
-    });
+  emailInput.addEventListener("blur", () => {
+    const result = isValidEmail(emailInput.value);
+    emailError.textContent = result.message;
+  });
 
-    form.addEventListener("submit", async function (event) {
-        event.preventDefault();
+  passwordInput.addEventListener("blur", () => {
+    const result = isValidPassword(passwordInput.value);
+    passwordError.textContent = result.message;
+  });
 
-        const emailCheck = isValidEmail(emailInput.value);
-        const passwordCheck = isValidPassword(passwordInput.value);
+  form.addEventListener("submit", async function (event) {
+    event.preventDefault();
 
-        emailError.textContent = emailCheck.message;
-        passwordError.textContent = passwordCheck.message;
+    const emailCheck = isValidEmail(emailInput.value);
+    const passwordCheck = isValidPassword(passwordInput.value);
 
-        if (!emailCheck.valid || !passwordCheck.valid) {
-            return;
-        }
+    emailError.textContent = emailCheck.message;
+    passwordError.textContent = passwordCheck.message;
 
-        const credentials = {
-            email: emailInput.value.trim(),
-            password: passwordInput.value.trim(),
-        };
+    if (!emailCheck.valid || !passwordCheck.valid) {
+      return;
+    }
 
-        try {
-            const data = await loginUser(credentials);
-            setAccessToken(data.data.accessToken);
-            setUser(data.data);
+    const credentials = {
+      email: emailInput.value.trim(),
+      password: passwordInput.value.trim(),
+    };
 
-            showAlert("Login successful!", "success", 3000);
-            setTimeout(() => {
-                window.location.href = "./index.html";
-            }, 1500);
-        } catch (error) {
-            console.error("Login failed:", error);
-            showAlert("Login failed.", error);
-            showAlert(
-                error.message || "Login failed. Please try again.",
-                error,
-                3000,
-            );
-        }
-    });
+    try {
+      const data = await loginUser(credentials);
+      setAccessToken(data.data.accessToken);
+      setUser(data.data);
+
+      showAlert("Login successful!", "success", 3000);
+      setTimeout(() => {
+        window.location.href = "./index.html";
+      }, 1500);
+    } catch (error) {
+      console.error("Login failed:", error);
+      showAlert("Login failed.", error);
+      showAlert(
+        error.message || "Login failed. Please try again.",
+        error,
+        3000,
+      );
+    }
+  });
 }

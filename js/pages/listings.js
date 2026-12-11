@@ -10,21 +10,21 @@ setupHeader();
 const container = document.getElementById("listingCards");
 
 export function renderListings(listings) {
-    container.innerHTML = ""; // Clear existing listings
+  container.innerHTML = ""; // Clear existing listings
 
-    listings.forEach((listing) => {
-        const col = document.createElement("div");
-        col.className = "col d-flex justify-content-center"; // Center the card in the column
+  listings.forEach((listing) => {
+    const col = document.createElement("div");
+    col.className = "col d-flex justify-content-center"; // Center the card in the column
 
-        const card = renderListingCard(listing);
-        col.appendChild(card);
-        container.appendChild(col);
-    });
+    const card = renderListingCard(listing);
+    col.appendChild(card);
+    container.appendChild(col);
+  });
 }
 
 export async function initListings() {
-    const response = await getAllListings();
-    renderListings(response);
+  const response = await getAllListings();
+  renderListings(response);
 }
 
 initListings();

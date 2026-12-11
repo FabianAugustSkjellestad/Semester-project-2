@@ -2,7 +2,7 @@ import { post } from "./apiClient.js";
 
 // Bid on a listing
 export async function bidOnListing(listingId, amount) {
-    return await post(`/auction/listings/${listingId}/bids`, {
-         amount,
-        });
+  return await post(`/auction/listings/${listingId}/bids`, {
+    amount,
+  });
 }
