@@ -128,7 +128,7 @@ export function renderListingCard(listing) {
   const viewMoreButton = document.createElement("a");
   viewMoreButton.textContent = "View more";
   viewMoreButton.className = "listing-card__btn mt-auto";
-  viewMoreButton.href = `../single-listing.html?id=${listing.id}`;
+  viewMoreButton.href = `single-listing.html?id=${listing.id}`;
   body.appendChild(viewMoreButton);
 
   card.appendChild(body);
