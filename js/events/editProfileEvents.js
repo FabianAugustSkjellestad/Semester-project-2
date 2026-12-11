@@ -5,6 +5,8 @@ export function setupEditProfileEvents(name) {
     const form = document.getElementById("editProfileForm");
     const cancelButton = document.getElementById("cancelEdit");
 
+    if (!form) return;
+
     form.addEventListener("submit", async (event) => {
         event.preventDefault();
 
@@ -29,15 +31,17 @@ export function setupEditProfileEvents(name) {
         }
     });
 
+    if (cancelButton) {
     cancelButton.addEventListener("click", () => {
         window.location.href = "./profile.html";
     });
+}
 
     //Logout button in header
     document.addEventListener("click", (e) => {
         const logoutButton = e.target.closest("#logoutButton, #mobileLogoutButton");
 
-        if (logoutButton) return;
+        if (!logoutButton) return;
         localStorage.removeItem("accessToken");
         localStorage.removeItem("user");
         window.location.href = "./index.html";
