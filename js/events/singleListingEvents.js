@@ -35,22 +35,16 @@ export function changeMainImage() {
 // Modal for deleting listing
 export function initDeleteModal() {
     const deleteButton = document.querySelector("[data-delete]");
-    const modal = document.getElementById("confirmModal");
-    const confirmDeleteButton = document.getElementById("deleteButton");
-    const cancelButton = document.getElementById("cancelButton");
+    const modalEl = document.getElementById("confirmModal");
+    const confirmDeleteButton = document.getElementById("confirmDeleteBtn");
 
-    if (!deleteButton || !modal || !confirmDeleteButton || !cancelButton) return;
+    if (!deleteButton || !modalEl || !confirmDeleteButton) return;
+
+    const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
 
     // Open modal
     deleteButton.addEventListener("click", () => {
-        modal.classList.remove("hidden");
-        modal.classList.add("flex");
-    });
-
-    // Close modal on cancel
-    cancelButton.addEventListener("click", () => {
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
+        modal.show();
     });
 
     // Confirm delete
@@ -62,14 +56,13 @@ export function initDeleteModal() {
 
         try {
             await deleteListing(listingId);
-            modal.classList.add("hidden");
-            modal.classList.remove("flex");
-            showAlert("Listing deleted successfully!", "success", 3000);
+            modal.hide();
+            showAlert("Listing deleted successfully.", "success", 3000);
             setTimeout(() => {
-                window.location.href = "./index.html";
+                window.location.href = "/profile.html";
             }, 3000);
         } catch (error) {
-            showAlert(error.message || "Failed to delete listing.", "error", 3000);
+            showAlert("Failed to delete listing.", "error", 3000);
         }
     });
 }
