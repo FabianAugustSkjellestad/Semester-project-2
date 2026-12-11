@@ -11927,6 +11927,17 @@ main {
   color: #fff;
 }
 
+.btn-cancel {
+  background: #ffffff;
+  color: #1a1d29;
+  border: 1px solid #e5e7eb;
+}
+.btn-cancel:hover, .btn-cancel:focus {
+  background: #f0f1f3;
+  color: #1a1d29;
+  border-color: #d5d8dd;
+}
+
 .bidly-header {
   background: #000000;
 }

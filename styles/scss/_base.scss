@@ -57,3 +57,17 @@ main {
         color: #fff;
     }
 }
+
+// Cancel button
+.btn-cancel {
+    background: $surface;
+    color: $ink;
+    border: 1px solid $border-soft;
+
+    &:hover,
+    &:focus {
+        background: #f0f1f3;
+        color: $ink;
+        border-color: #d5d8dd;
+    }
+}
