@@ -3,6 +3,8 @@
     border-radius: $radius-lg; // 16px
     overflow: hidden; // Ensures content doesn't overflow the card
     height: 100%; // Ensures the card takes up the full height of its container
+    width: 100%; // Ensures the card takes up the full width of its container
+    min-width: 0; // Prevents the card from shrinking too much in flex containers
 
     &__media {
         position: relative;
@@ -31,6 +33,7 @@
 
     &__body {
         padding: 0.75rem;
+        min-width: 0; // Prevents content from overflowing in flex containers
     }
 
     &__meta {

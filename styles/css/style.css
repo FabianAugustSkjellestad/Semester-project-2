@@ -11965,6 +11965,8 @@ main {
   border-radius: 16px;
   overflow: hidden;
   height: 100%;
+  width: 100%;
+  min-width: 0;
 }
 .listing-card__media {
   position: relative;
@@ -11989,6 +11991,7 @@ main {
 }
 .listing-card__body {
   padding: 0.75rem;
+  min-width: 0;
 }
 .listing-card__meta {
   margin-bottom: 0.4rem;
