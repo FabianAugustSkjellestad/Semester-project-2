@@ -19,31 +19,31 @@
   <body>
     <header id="header" class="bidly-header">
     </header>
-    <main class="bg-background d-flex min-vh-100 justify-content-center">
-      <div class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-3 py-2 fw-medium" ></div>
-      <div class="auth-card auth-card--wide my-5 mx-3 mx-md-0">
-        <h1 class="auth-card__title text-center mb-4">Create Listing</h1>
+    <main class="bg-background d-flex align-items-start justify-content-center">
+      <div class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-3 py-2 fw-medium" role="alert" ></div>
+      <div class="auth-card mx-3 mt-5 mb-5 w-100 p-4 p-md-5 shadow-sm rounded">
+        <h1 class="auth-card__title text-center fw-semibold mb-4">Create Listing</h1>
         <!-- Title -->
-        <form id="createListingForm" class="d-flex flex-column">
-          <div class="mt-3">
-            <label for="listingTitle" class="form-label fw-semibold">Title</label>
+        <form id="createListingForm">
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label for="listingTitle" class="fw-medium auth-card__label">Title</label>
             <input 
             type="text"
             id="listingTitle" 
             name="listingTitle"
-            class="form-control auth-input"
-            placeholder="Enter title"
+            class="form-control auth-card__input"
+            placeholder="Enter listing title"
             required
             />
             </div>
 
           <!-- Description -->
-          <div class="mt-3">
-            <label for="listingDescription" class="form-label fw-semibold">Description</label>
+          <div class="d-flex flex-column gap-1 mt-3">
+            <label for="listingDescription" class="fw-medium auth-card__label">Description</label>
             <textarea
             id="listingDescription"
             name="listingDescription"
-            class="form-control auth-input"
+            class="form-control auth-card__input"
             rows="4"
             placeholder="Enter description"
             required
@@ -52,13 +52,13 @@
 
           <!-- Image URL inputs -->
            <div id="imageInputContainer">
-            <div class="mt-3">
-              <label for="listingImage" class="form-label fw-semibold">Image URL</label>
+            <div class="d-flex flex-column gap-1 mt-3">
+              <label for="listingImage" class="fw-medium auth-card__label">Image URL</label>
               <input
               type="url"
               id="listingImage"
               name="listingImage"
-              class="form-control auth-input"
+              class="form-control auth-card__input"
               placeholder="Enter image URL"
               required
               />
@@ -66,10 +66,10 @@
            </div> 
            
           <!-- Add Image Button -->
-           <div class="d-flex justify-content-end mt-3">
+           <div class="d-flex justify-content-end mt-2">
             <i 
             id="addImageButton"
-            class="fa-regular fa-image text-accent fs-4"
+            class="fa-regular fa-image"
             role="button"
             title="Add Image"
             aria-label="Add Image"
@@ -77,26 +77,26 @@
             </div>
 
             <!-- Tags -->
-            <div class="mt-3">
-              <label for="tags" class="form-label fw-semibold">Tags</label>
+            <div class="d-flex flex-column gap-1 mt-3">
+              <label for="tags" class="fw-medium auth-card__label">Tags</label>
               <input
               type="text"
               id="tags"
               name="tags"
-              class="form-control auth-input"
-              placeholder="Enter tags (comma-separated)"
+              class="form-control auth-card__input"
+              placeholder="Enter tags separated by commas"
               required
               />
               </div>
 
               <!-- End Date -->
-              <div class="mt-3">
-                <label for="endDate" class="form-label fw-semibold">Ends At</label>
+              <div class="d-flex flex-column gap-1 mt-3">
+                <label for="endDate" class="fw-medium auth-card__label">Ends At</label>
                 <input
                 type="date"
                 id="endDate"
                 name="endDate"
-                class="form-control auth-input"
+                class="form-control auth-card__input"
                 min="2026-12-20"
                 max="2027-12-20"
                 required
@@ -104,13 +104,13 @@
                 </div>
 
           <!-- Submit Button -->
-           <div class="d-flex gap-3 mt-4">
-            <button type="submit" class="btn btn-accent flex-fill">Publish listing</button>
-            <button type="button" id="cancelListing" class="btn btn-outline-accent">Cancel</button>
+           <div class="d-flex flex-column flex-md-row gap-2 mt-4">
+            <button type="submit" class="auth-card__btn btn-ink flex-fill py-2">Publish listing</button>
+            <button type="button" id="cancelListing" class="auth-card__btn btn-outline-accent flex-fill py-2">Cancel</button>
             </div>
             </form>
             </div>
-            
+
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
@@ -122,6 +122,5 @@
           </div>
           </div>
         </footer>
-    <script type="module" src="/js/index.js"></script>
   </body>
 </html>
