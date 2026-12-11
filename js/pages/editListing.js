@@ -14,6 +14,6 @@ if (!id) {
     console.error("No listing ID provided in the URL.");
 } else {
     await renderEditListing(id);
-    setupAddImageEvents();
+    setupAddImageEvent();
     setupEditListingEvents(id);
 }
