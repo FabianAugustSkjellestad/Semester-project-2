@@ -80,7 +80,7 @@ export async function createListingEvent() {
         }
     });
 
-    cancelListing.addEventListener('click', () => {
+    cancelButton.addEventListener('click', () => {
         window.location.href = "./index.html";
     });
 }
