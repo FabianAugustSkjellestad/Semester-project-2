@@ -12171,14 +12171,15 @@ main {
   font-size: 1.1rem;
 }
 .auth-card__btn:hover {
-  background: rgb(86.2573850501%, 54.7478379998%, 3.9386933813%);
+  background: rgb(2.4348844015%, 2.7158326017%, 3.8396254024%);
+  color: #ffffff;
 }
 .auth-card__link {
   color: #1a1d29;
   text-decoration: none;
 }
 .auth-card__link:hover {
-  color: #f5a524;
+  text-decoration: underline;
 }
 
 /*# sourceMappingURL=style.css.map */

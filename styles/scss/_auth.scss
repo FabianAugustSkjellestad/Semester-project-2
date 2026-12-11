@@ -33,7 +33,8 @@
         font-size: 1.1rem;
 
         &:hover {
-            background: darken($amber, 10%);
+            background: darken($ink, 10%);
+            color: $surface;
         }
     }
 
@@ -42,7 +43,7 @@
         text-decoration: none;
 
         &:hover {
-            color: $amber;
+            text-decoration: underline;
         }
     }
 }
