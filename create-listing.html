@@ -14,13 +14,103 @@
     rel="stylesheet" />
     <link rel="stylesheet" href="styles/css/style.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <script type="module" src="./js/pages/listings.js"></script>
+    <script type="module" src="./js/pages/create-listing.js"></script>
   </head>
   <body>
     <header id="header" class="bidly-header">
     </header>
-    <main>
-      
+    <main class="bg-background d-flex min-vh-100 justify-content-center">
+      <div class="alert-message position-fixed top-0 end-0 mt-4 me-4 z-3 d-none rounded border px-3 py-2 fw-medium" ></div>
+      <div class="auth-card auth-card--wide my-5 mx-3 mx-md-0">
+        <h1 class="auth-card__title text-center mb-4">Create Listing</h1>
+        <!-- Title -->
+        <form id="createListingForm" class="d-flex flex-column">
+          <div class="mt-3">
+            <label for="listingTitle" class="form-label fw-semibold">Title</label>
+            <input 
+            type="text"
+            id="listingTitle" 
+            name="listingTitle"
+            class="form-control auth-input"
+            placeholder="Enter title"
+            required
+            />
+            </div>
+
+          <!-- Description -->
+          <div class="mt-3">
+            <label for="listingDescription" class="form-label fw-semibold">Description</label>
+            <textarea
+            id="listingDescription"
+            name="listingDescription"
+            class="form-control auth-input"
+            rows="4"
+            placeholder="Enter description"
+            required
+            ></textarea>
+          </div>
+
+          <!-- Image URL inputs -->
+           <div id="imageInputContainer">
+            <div class="mt-3">
+              <label for="listingImage" class="form-label fw-semibold">Image URL</label>
+              <input
+              type="url"
+              id="listingImage"
+              name="listingImage"
+              class="form-control auth-input"
+              placeholder="Enter image URL"
+              required
+              />
+            </div>
+           </div> 
+           
+          <!-- Add Image Button -->
+           <div class="d-flex justify-content-end mt-3">
+            <i 
+            id="addImageButton"
+            class="fa-regular fa-image text-accent fs-4"
+            role="button"
+            title="Add Image"
+            aria-label="Add Image"
+            ></i>
+            </div>
+
+            <!-- Tags -->
+            <div class="mt-3">
+              <label for="tags" class="form-label fw-semibold">Tags</label>
+              <input
+              type="text"
+              id="tags"
+              name="tags"
+              class="form-control auth-input"
+              placeholder="Enter tags (comma-separated)"
+              required
+              />
+              </div>
+
+              <!-- End Date -->
+              <div class="mt-3">
+                <label for="endDate" class="form-label fw-semibold">Ends At</label>
+                <input
+                type="date"
+                id="endDate"
+                name="endDate"
+                class="form-control auth-input"
+                min="2026-12-20"
+                max="2027-12-20"
+                required
+                />
+                </div>
+
+          <!-- Submit Button -->
+           <div class="d-flex gap-3 mt-4">
+            <button type="submit" class="btn btn-accent flex-fill">Publish listing</button>
+            <button type="button" id="cancelListing" class="btn btn-outline-accent">Cancel</button>
+            </div>
+            </form>
+            </div>
+            
     </main>
     <footer class="bidly-footer py-4 mt-5">
       <div class="container-fluid px-4 px-lg-5 text-center">
