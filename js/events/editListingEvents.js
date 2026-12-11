@@ -1,5 +1,5 @@
 import { showAlert } from "../utils/alert.js";
-import { updateListing } from "../api/listing.js";
+import { updateListing } from "../api/listings.js";
 
 export function setupEditListingEvents(id) {
     const form = document.getElementById('editListingForm');
