@@ -13,6 +13,7 @@ export function renderListingCard(listing) {
       ? imageUrl
       : "./images/placeholder-image.jpg";
   image.onerror = () => {
+    image.onerror = null; // Prevent infinite loop if placeholder fails
     image.src = "./images/placeholder-image.jpg";
   };
   image.alt = listing.media?.[0]?.alt || "Listing Image";
